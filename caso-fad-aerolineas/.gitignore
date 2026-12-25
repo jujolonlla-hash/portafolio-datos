@@ -1,0 +1,15 @@
+# Datos y archivos de la universidad: no se publican mientras no haya permiso del profesor
+data/
+*.accdb
+*.xlsx
+*.xlsm
+*.pbix
+*.parquet
+*.csv
+*.laccdb
+
+# Documentos, entregas y videos del curso: enunciado, resúmenes ejecutivos y comprimidos
+*.pdf
+*.docx
+*.zip
+*.mp4

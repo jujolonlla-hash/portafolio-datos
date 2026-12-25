@@ -1,0 +1,11 @@
+# Instrucciones privadas para Claude Code
+CLAUDE.local.md
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistema
+Thumbs.db
+desktop.ini
